@@ -35,3 +35,48 @@ This system helps security professionals, developers, and organizations make fas
 ---
 
 ## 🏗️ System Architecture
+
+---
+
+## 🎯 Objectives
+
+- Automate vulnerability intelligence analysis  
+- Improve security visibility across systems  
+- Enable faster decision-making in cybersecurity  
+- Reduce reliance on manual vulnerability research  
+
+---
+
+## 🌍 Impact
+
+Modern cybersecurity requires fast and accurate vulnerability analysis. This system contributes to improving security by enabling early detection of risks, reducing response time, and enhancing overall resilience against cyber threats.
+
+---
+
+## 🧠 Technologies Used
+
+- Python  
+- API Integration (CVE / Security Data Sources)  
+- Data Analysis  
+- Automation & Scripting  
+
+---
+
+## 📈 Future Enhancements
+
+- AI-based vulnerability prioritization  
+- Real-time threat monitoring  
+- Dashboard visualization  
+- Integration with security tools (SIEM / DevSecOps)  
+
+---
+
+## ⚖️ Disclaimer
+
+This project is intended for educational and ethical cybersecurity research purposes only. It should only be used on systems you own or have permission to analyze.
+
+---
+
+## 🙌 Support
+
+If you find this project useful, consider giving it a ⭐️
